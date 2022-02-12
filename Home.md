@@ -5,6 +5,7 @@ This wiki explains how you can use this api.
 <br>
 
 <a name="routes">
+
 ## Routes
 ~ is the base url of the api!
 
@@ -116,4 +117,5 @@ Example:
 `GET http://localhost:6942/d/hG5D_q` → `Test somes`
 
 </a>
+
 </a>
