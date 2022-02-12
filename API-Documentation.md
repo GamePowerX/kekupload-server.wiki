@@ -1,6 +1,6 @@
-# Welcome to the uploadserver wiki!
+# Welcome to the API Documentation
 
-This wiki explains how you can use this api.
+This explains how you can use this api.
 
 <br>
 
