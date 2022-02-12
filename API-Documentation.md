@@ -1,5 +1,3 @@
-# Welcome to the API Documentation
-
 This explains how you can use this api.
 
 <br>
