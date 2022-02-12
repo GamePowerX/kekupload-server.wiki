@@ -1,3 +1,6 @@
+[:house:](https://github.com/KekOnTheWorld/uploadserver/wiki)
+
+
 [Routes](#routes)
 - [Create upload stream](#route_create)
 - [Upload chunk](#route_upload)
