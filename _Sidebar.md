@@ -1,4 +1,4 @@
-[:house:](https://github.com/KekOnTheWorld/uploadserver/wiki)
+[:house:](https://github.com/KekOnTheWorld/uploadserver/wiki/API_Documentation)
 
 
 [Routes](#routes)
