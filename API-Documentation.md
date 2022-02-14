@@ -67,6 +67,30 @@ Example:
 
 <hr>
 
+<a name="route_remove">
+
+### POST ~/r/\<id>/
+This route is used to close an upload stream. This will delete the tmp file that was generated.
+
+<br>
+
+**Parameters:**<br>
+| Name         | Description     | Type |
+|--------------|-----------|------------|
+| \<id> | The upload stream id      | string (len == 64, result of [create](#route_create))        |
+
+<br>
+
+**Result:**<br>
+If the request succeeded you will receive an 'OK'.
+
+Example:
+
+`POST http://localhost:6942/r/85bvoJGgos5pD5p4yH3hGV-0GnpxsM6Kr7fRJwf-GGcC-xgfww6XHqFNVUwYH_i1` → `OK`
+</a>
+
+<hr>
+
 <a name="route_finish">
 
 ### POST ~/f/\<id>/\<hash>
@@ -113,6 +137,27 @@ If the request succeeds and the id is valid you will receive the uploaded file.
 Example:
 
 `GET http://localhost:6942/d/hG5D_q` → `Test somes`
+
+</a>
+
+<hr>
+
+<a name="route_embed">
+
+### GET ~/e/\<id>/
+This route is used to embed an uploaded file on discord or other platforms that support embeding. The id is the result of [finish](#route_finish)!
+
+<br>
+
+**Parameters:**<br>
+| Name         | Description     | Type |
+|--------------|-----------|------------|
+| \<id> | The file id      | string (len == 6)        |
+
+<br>
+
+**Result:**<br>
+If the request succeeds and the id is valid you will receive HTML which contains the correct tags to embed the file.
 
 </a>
 
